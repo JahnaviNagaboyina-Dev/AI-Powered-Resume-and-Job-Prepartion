@@ -8,8 +8,8 @@ interface SignupPageProps {
 
 export const SignupPage: React.FC<SignupPageProps> = ({ onSignupSuccess }) => {
   const navigate = useNavigate();
-  const [fullName, setFullName] = useState<string>('Jeevamani');
-  const [email, setEmail] = useState<string>('Jeevamani@example.com');
+  const [fullName, setFullName] = useState<string>('N.jahnavi');
+  const [email, setEmail] = useState<string>('nagaboyinajahnavi999@gmail.com');
   const [password, setPassword] = useState<string>('password123');
   const [confirmPassword, setConfirmPassword] = useState<string>('password123');
   const [showPassword, setShowPassword] = useState<boolean>(false);

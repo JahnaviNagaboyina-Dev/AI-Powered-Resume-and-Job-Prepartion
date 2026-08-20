@@ -31,10 +31,10 @@ export default function App() {
         return null;
       }
     }
-    // Default initial mock logged-in state matching Figma screen (Jeevamani)
+    // Default initial mock logged-in state with user credentials
     return {
-      name: 'Jeevamani',
-      email: 'Jeevamani@example.com',
+      name: 'N.jahnavi',
+      email: 'nagaboyinajahnavi999@gmail.com',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80',
     };
   });

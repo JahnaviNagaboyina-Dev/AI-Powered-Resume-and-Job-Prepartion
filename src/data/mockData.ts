@@ -9,10 +9,10 @@ import {
 
 export const INITIAL_RESUME_DATA: ResumeData = {
   personalInfo: {
-    fullName: 'Jeevamani',
-    email: 'Jeevamani@example.com',
-    phone: '+1 23 456 78900',
-    location: 'Visakhapatnam',
+    fullName: 'N.jahnavi',
+    email: 'nagaboyinajahnavi999@gmail.com',
+    phone: '+91 98765 43210',
+    location: 'Visakhapatnam, India',
     careerObjective: 'Motivated Computer Science graduate with strong problem-solving and full-stack development skills, aiming to contribute innovative solutions to scalable software applications.',
   },
   education: [
