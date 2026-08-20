@@ -1,0 +1,7 @@
+{
+  "name": "Prep2Ready.AI",
+  "description": "AI-powered resume builder, ATS analyzer, and realistic mock interview platform for students and job seekers.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
