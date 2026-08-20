@@ -113,8 +113,9 @@ export const HomePage: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 shadow-2xl border-4 border-purple-300/40 text-gray-800 rotate-1 hover:rotate-0 transition-transform duration-300">
                 <div className="border-b border-gray-100 pb-4 mb-4 flex items-center justify-between">
                   <div>
-                    <h3 className="font-extrabold text-lg text-gray-900 font-['Outfit']">Jeevamani K.</h3>
+                    <h3 className="font-extrabold text-lg text-gray-900 font-['Outfit']">N.jahnavi</h3>
                     <p className="text-xs text-purple-600 font-semibold">Full Stack Developer & AI Enthusiast</p>
+                    <p className="text-[11px] text-gray-500 font-medium mt-0.5">nagaboyinajahnavi999@gmail.com</p>
                   </div>
                   <div className="flex gap-1 text-amber-400">
                     {[...Array(5)].map((_, i) => (
@@ -127,7 +128,7 @@ export const HomePage: React.FC = () => {
                   <div>
                     <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Career Objective</p>
                     <p className="text-gray-600 text-xs mt-0.5 line-clamp-2">
-                      Passionate computer science graduate dedicated to building resilient distributed systems and responsive user experiences.
+                      Motivated Computer Science graduate with strong problem-solving and full-stack development skills, aiming to contribute innovative solutions to scalable software applications.
                     </p>
                   </div>
 

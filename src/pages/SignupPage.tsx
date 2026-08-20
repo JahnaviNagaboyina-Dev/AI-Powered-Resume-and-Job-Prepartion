@@ -94,7 +94,7 @@ export const SignupPage: React.FC<SignupPageProps> = ({ onSignupSuccess }) => {
                   required
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
-                  placeholder="e.g. Jeevamani"
+                  placeholder="e.g. N.jahnavi"
                   className="w-full bg-[#F8FAFC] border border-gray-200 rounded-xl pl-10 pr-4 py-2.5 text-xs sm:text-sm text-gray-800 focus:outline-hidden focus:ring-2 focus:ring-purple-500"
                 />
               </div>

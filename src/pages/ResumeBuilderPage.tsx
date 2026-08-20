@@ -203,7 +203,7 @@ export const ResumeBuilderPage: React.FC = () => {
                     type="text"
                     value={resumeData.personalInfo.fullName}
                     onChange={(e) => handlePersonalChange('fullName', e.target.value)}
-                    placeholder="e.g. Jeevamani"
+                    placeholder="e.g. N.jahnavi"
                     className="w-full bg-[#F8FAFC] border border-gray-200 rounded-xl px-3.5 py-2.5 text-sm text-gray-800 focus:outline-hidden focus:ring-2 focus:ring-purple-500"
                   />
                 </div>
@@ -214,7 +214,7 @@ export const ResumeBuilderPage: React.FC = () => {
                     type="email"
                     value={resumeData.personalInfo.email}
                     onChange={(e) => handlePersonalChange('email', e.target.value)}
-                    placeholder="e.g. Jeevamani@example.com"
+                    placeholder="e.g. nagaboyinajahnavi999@gmail.com"
                     className="w-full bg-[#F8FAFC] border border-gray-200 rounded-xl px-3.5 py-2.5 text-sm text-gray-800 focus:outline-hidden focus:ring-2 focus:ring-purple-500"
                   />
                 </div>
@@ -225,7 +225,7 @@ export const ResumeBuilderPage: React.FC = () => {
                     type="tel"
                     value={resumeData.personalInfo.phone}
                     onChange={(e) => handlePersonalChange('phone', e.target.value)}
-                    placeholder="+1 23 456 78900"
+                    placeholder="+91 98765 43210"
                     className="w-full bg-[#F8FAFC] border border-gray-200 rounded-xl px-3.5 py-2.5 text-sm text-gray-800 focus:outline-hidden focus:ring-2 focus:ring-purple-500"
                   />
                 </div>
